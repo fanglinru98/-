@@ -1,0 +1,103 @@
+{
+  "subject": {
+    "description": "First-person shooter (FPS) perspective of a cybernetic mercenary holding a dual-barreled smart pistol in a dystopian mega-city.",
+    "mirror_rules": "HUD elements and text must be legible and non-mirrored. Charge meter reads '100%'.",
+    "age": "N/A",
+    "expression": {
+      "eyes": null,
+      "mouth": null,
+      "overall": "Adrenaline-fueled, chaotic, fast-paced"
+    },
+    "face": {
+      "preserve_original": "false",
+      "texture": "Ocular implant interface, glitch effects",
+      "makeup": null,
+      "features": "Augmented reality (AR) overlay with scan lines"
+    },
+    "hair": null,
+    "body": {
+      "frame": "Robotic prosthetic arm visible in foreground",
+      "waist": null,
+      "chest": null,
+      "legs": "Not visible",
+      "skin": {
+        "visible_areas": "None (cybernetics)",
+        "tone": "Chrome and synthetic black",
+        "texture": "Carbon fiber weave, exposed wiring, neon tubing",
+        "lighting_effect": "Pink and cyan reflections from city lights"
+      }
+    },
+    "pose": {
+      "position": "First-person view, weapon canted slightly sideways, dynamic movement",
+      "base": "Parkour/Wall-running stance",
+      "overall": "High-velocity action camera angle"
+    },
+    "clothing": {
+      "top": {
+        "effect": "Tech-wear jacket sleeve, tactical wrist computer"
+      },
+      "bottom": null
+    }
+  },
+  "accessories": {
+    "jewelry": null,
+    "device": "Experimental Smart Pistol. Matte black finish with glowing yellow heat vents. Holographic ammo projection displaying '12/12'.",
+    "prop": "HUD Overlay: Red enemy outlines, Threat detection (center), Mini-map (top right), Health bar (bottom left). Text prompt: 'WARNING: SECTOR 4 LOCKDOWN'."
+  },
+  "photography": {
+    "camera_style": "In-game screenshot, Ray-traced Render",
+    "angle": "First-person POV, high FOV (Field of View)",
+    "shot_type": "Landscape, POV",
+    "aspect_ratio": "16:9",
+    "texture": "Next-gen graphics, wet surface reflections, chromatic aberration, digital noise",
+    "lighting": "Neon signage (pink, purple, cyan), dark shadows, volumetric fog, wet pavement glare",
+    "depth_of_field": "Motion blur on edges, sharp focus on weapon and immediate target"
+  },
+  "background": {
+    "setting": "Rain-slicked rooftop in a Cyberpunk metropolis",
+    "wall_color": "Dark concrete and neon",
+    "elements": [
+      "Massive holographic billboards featuring anime girls",
+      "Flying cars in traffic lanes below",
+      "Dense skyscrapers blocking the sky",
+      "Heavy rain falling"
+    ],
+    "atmosphere": "Dystopian, gritty, technological noir",
+    "lighting": "Artificial city lights, gloom, lightning flashes"
+  },
+  "the_vibe": {
+    "energy": "High-octane, rebellious",
+    "mood": "Dark, electric, dangerous",
+    "authenticity": "High-end PC game screenshot",
+    "intimacy": "Visceral combat",
+    "story": "escaping a corporate security raid",
+    "caption_energy": "System Override"
+  },
+  "constraints": {
+    "must_keep": [
+      "FPS perspective",
+      "Glitchy HUD elements",
+      "Cybernetic hand details",
+      "Neon lighting",
+      "Text 'WARNING: SECTOR 4 LOCKDOWN'",
+      "Rain effects"
+    ],
+    "avoid": [
+      "Third-person view",
+      "Daylight",
+      "Nature/Trees",
+      "Medieval weaponry",
+      "Clean military aesthetic"
+    ]
+  },
+  "negative_prompt": [
+    "third person",
+    "sunlight",
+    "grass",
+    "mountains",
+    "clean",
+    "low poly",
+    "blurry",
+    "peaceful"
+  ]
+}
